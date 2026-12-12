@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3WORDS word picture mockup</title>
+    <style>
+      @font-face {
+        font-family: Inter;
+        font-style: normal;
+        font-weight: 200;
+        font-display: swap;
+        src: url("../node_modules/@fontsource/inter/files/inter-latin-200-normal.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: Inter;
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: Inter;
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+        src: url("../node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: Inter;
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("../node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2") format("woff2");
+      }
+
+      :root {
+        --bg: #f8f9fa;
+        --text: #212529;
+        --card: #ffffff;
+        --line: #e6e7e8;
+        --bar: #965ba5;
+        --muted: #7f7f7f;
+        --ok: #1f7a34;
+        color-scheme: light;
+      }
+      html[data-theme="dark"] {
+        --bg: #1c1620;
+        --text: #eee8f0;
+        --card: #27202c;
+        --line: #3a3342;
+        --bar: #7e4a8c;
+        --muted: #a79fad;
+        --ok: #9dcea8;
+        color-scheme: dark;
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--text);
+        font-family: Inter, system-ui, sans-serif;
+        font-weight: 400;
+        line-height: 1.5;
+      }
+      .bar {
+        background: var(--bar);
+        padding: 0.75rem 1.1rem;
+      }
+      .bar img { height: 1.65rem; display: block; }
+      .stage {
+        max-width: 390px;
+        margin: 0 auto;
+        padding: 1.25rem 1rem 2rem;
+      }
+      .banner {
+        font-size: 0.78rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--muted);
+        font-weight: 600;
+        margin: 0 0 0.8rem;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 0.6rem;
+        padding: 1.15rem 1.15rem 1.05rem;
+        box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.18);
+        margin: 0 0 1.5rem;
+      }
+      .correct {
+        margin: 0 0 0.85rem;
+        color: var(--ok);
+        font-weight: 700;
+        font-size: 1.05rem;
+      }
+      .stack {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .stack li {
+        font-size: 1.55rem;
+        font-weight: 600;
+        line-height: 1.25;
+        letter-spacing: -0.02em;
+      }
+      .letter {
+        color: #965ba5;
+        font-weight: 700;
+      }
+      .answer {
+        margin: 0.85rem 0 0.7rem;
+        padding-top: 0.75rem;
+        border-top: 1px solid var(--line);
+        font-size: 2rem;
+        font-weight: 200;
+        letter-spacing: -0.02em;
+        line-height: 1.15;
+      }
+      .line {
+        margin: 0;
+        font-size: 0.98rem;
+      }
+      .tag {
+        display: inline-block;
+        margin-bottom: 0.35rem;
+        padding: 0.1rem 0.4rem;
+        border-radius: 0.25rem;
+        background: #965ba5;
+        color: #fff;
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+      .note {
+        margin: 0.45rem 0 0;
+        color: var(--muted);
+        font-size: 0.8rem;
+      }
+      .next {
+        margin-top: 1rem;
+        background: var(--bar);
+        color: #fff;
+        border: 0;
+        border-radius: 0.25rem;
+        min-height: 44px;
+        padding: 0.45rem 1rem;
+        font: 600 1rem Inter, system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bar">
+      <img src="../public/images/logo-white.svg" alt="3WORDS" />
+    </header>
+    <main class="stage">
+      <p class="banner">Mockup only. Not part of the game.</p>
+
+      <article class="card" id="paradise">
+        <p class="correct">Correct!</p>
+        <ul class="stack">
+          <li><span class="letter">p</span>romised</li>
+          <li><span class="letter">p</span>erfect</li>
+          <li><span class="letter">p</span>ark</li>
+        </ul>
+        <p class="answer"><span class="letter">P</span>aradise</p>
+        <p class="line">A promised, perfect park... Paradise</p>
+        <button class="next" type="button">NEXT</button>
+      </article>
+
+      <article class="card" id="samson">
+        <p class="correct">Correct!</p>
+        <ul class="stack">
+          <li><span class="letter">s</span>trong</li>
+          <li><span class="letter">s</span>layer</li>
+          <li><span class="letter">s</span>educed</li>
+        </ul>
+        <p class="answer"><span class="letter">S</span>amson</p>
+        <p class="tag">Example copy</p>
+        <p class="line">A strong slayer, seduced... Samson</p>
+        <p class="note">Placeholder. puzzles.json has no line for this puzzle. Samson is a real puzzle: strong, slayer, seduced.</p>
+        <button class="next" type="button">NEXT</button>
+      </article>
+    </main>
+    <script>
+      const theme = new URLSearchParams(location.search).get("theme");
+      if (theme === "dark" || theme === "light") document.documentElement.dataset.theme = theme;
+    </script>
+  </body>
+</html>
