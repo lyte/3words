@@ -76,10 +76,17 @@ body {
 h1,
 .answer-label {
   font-size: 2rem;
-  font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.2;
   margin: 0 0 0.75rem;
+}
+
+h1 {
+  font-weight: 200;
+}
+
+.answer-label {
+  font-weight: 700;
 }
 
 p {
@@ -410,14 +417,10 @@ a:hover {
   color: var(--text);
 }
 
-.site-footer {
-  padding: 1.5rem 1rem 2.25rem;
-  text-align: center;
+.settings-credit {
+  margin: 2rem 0 0;
   color: var(--muted);
-}
-
-.site-footer p {
-  margin: 0;
+  font-size: 0.95rem;
 }
 
 .stats {

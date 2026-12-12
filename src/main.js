@@ -1,4 +1,5 @@
 import "bootstrap/dist/css/bootstrap.min.css";
+import "@fontsource/inter/latin-200.css";
 import "@fontsource/inter/latin-400.css";
 import "@fontsource/inter/latin-600.css";
 import "@fontsource/inter/latin-700.css";
@@ -297,7 +298,8 @@ function renderSettings() {
         <li><span>Hints used</span><strong>${state.sessionHints} this sitting, ${score.hints} in total</strong></li>
       </ul>
       <button type="button" class="btn btn-quiet" data-action="reset" data-testid="reset">Reset progress</button>
-    </section>`;
+    </section>
+    <p class="settings-credit">made by futuristicvlad</p>`;
 }
 
 function renderError() {

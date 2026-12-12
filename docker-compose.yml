@@ -24,4 +24,5 @@ x-casaos:
     en_us: 3WORDS
   tagline:
     en_us: Guess the Bible character, place, event or thing from three words
+  icon: https://raw.githubusercontent.com/lyte/3words/main/public/icons/icon-512.png
   port_map: "7767"
