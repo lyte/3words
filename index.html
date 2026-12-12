@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="3WORDS game to help you recall Bible persons, places, things and events." />
+    <meta name="author" content="futuristicvlad" />
+    <meta name="theme-color" content="#965BA5" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="3WORDS" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>3WORDS</title>
+    <link rel="icon" href="/icons/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  </head>
+  <body>
+    <nav class="site-nav" aria-label="Main">
+      <div class="nav-inner">
+        <a href="#/" aria-label="3WORDS home"><img class="logo" src="/images/logo-white.svg" alt="3WORDS" /></a>
+        <div class="nav-links">
+          <a href="#/" data-nav="instructions">Instructions</a>
+          <a href="#/play" data-nav="play">Play</a>
+          <a class="nav-settings" href="#/settings" data-nav="settings" aria-label="Settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19.1 12.9a7.4 7.4 0 0 0 .1-1.8l2-1.6-2-3.4-2.4 1a7.2 7.2 0 0 0-1.6-.9l-.4-2.5h-4l-.4 2.5a7.2 7.2 0 0 0-1.6.9l-2.4-1-2 3.4 2 1.6a7.4 7.4 0 0 0 0 1.8l-2 1.6 2 3.4 2.4-1a7.2 7.2 0 0 0 1.6.9l.4 2.5h4l.4-2.5a7.2 7.2 0 0 0 1.6-.9l2.4 1 2-3.4-2-1.6ZM12 15.5A3.5 3.5 0 1 1 15.5 12 3.5 3.5 0 0 1 12 15.5Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main" class="sheet">
+      <p>Loading the puzzles…</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>made by futuristicvlad</p>
+    </footer>
+
+    <div id="live" class="visually-hidden" aria-live="polite"></div>
+
+    <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+      <h2 id="confirm-title">Reveal answer</h2>
+      <p>Are you sure you want to see the answer?</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-quiet" id="confirm-no">No</button>
+        <button type="button" class="btn btn-purple" id="confirm-yes">Yes</button>
+      </div>
+    </dialog>
+
+    <dialog id="answer-dialog" aria-labelledby="answer-title">
+      <h2 id="answer-title">The answer is</h2>
+      <p class="revealed-answer" id="revealed-answer"></p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-purple" id="answer-close">Close</button>
+      </div>
+    </dialog>
+
+    <dialog id="reset-dialog" aria-labelledby="reset-title">
+      <h2 id="reset-title">Reset progress?</h2>
+      <p>This clears correct, skipped, revealed and hint counts on this device. Your dark mode and Group Mode choices stay.</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-quiet" id="reset-no">Cancel</button>
+        <button type="button" class="btn btn-purple" id="reset-yes">Reset progress</button>
+      </div>
+    </dialog>
+
+    <noscript>
+      <p class="sheet">3WORDS needs JavaScript. Your progress stays in this browser, and the puzzles are in a file on this server.</p>
+    </noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

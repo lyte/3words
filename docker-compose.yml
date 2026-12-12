@@ -1,0 +1,26 @@
+name: 3words
+services:
+  3words:
+    image: ghcr.io/lyte/3words:latest
+    container_name: 3words
+    restart: unless-stopped
+    ports:
+      - "8088:80"
+    volumes:
+      - /DATA/AppData/3words/data:/usr/share/nginx/html/data
+    x-casaos:
+      envs: []
+      ports:
+        - container: "80"
+          description:
+            en_us: Web port for the game
+x-casaos:
+  architectures:
+    - amd64
+    - arm64
+  main: 3words
+  title:
+    en_us: 3WORDS
+  tagline:
+    en_us: Guess the Bible character, place, event or thing from three words
+  port_map: "8088"
