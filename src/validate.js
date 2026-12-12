@@ -46,6 +46,9 @@ export function validatePuzzles(data) {
     if (typeof puzzle.answer !== "string" || !puzzle.answer.trim()) {
       errors.push(`${label}: "answer" must be text.`);
     }
+    if (puzzle.picture != null && typeof puzzle.picture !== "string") {
+      errors.push(`${label}: "picture" must be a one-line breakdown, or "" if you have not written one yet.`);
+    }
     if (puzzle.accept != null && (!Array.isArray(puzzle.accept) || puzzle.accept.some((item) => typeof item !== "string"))) {
       errors.push(`${label}: "accept" must be a list of other accepted spellings (use [] if there are none).`);
     }

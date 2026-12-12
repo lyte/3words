@@ -9,6 +9,18 @@ src, dst = sys.argv[1], sys.argv[2]
 root = ET.parse(src).getroot()
 changes = []
 
+# One-line breakdowns are not in the XML. Keep any picture text already in the
+# destination file so a re-run does not wipe lines written by hand.
+PARADISE_PICTURE = "A promised, perfect park... Paradise"
+existing_pictures = {}
+try:
+    old = json.load(open(dst, encoding="utf-8"))
+    for item in old.get("puzzles", []):
+        if isinstance(item.get("picture"), str):
+            existing_pictures[item.get("id")] = item["picture"]
+except (OSError, json.JSONDecodeError):
+    pass
+
 # Spelling and grammar fixes, keyed by (1-based quiz number, field). Each is (old, new).
 FIXES = {
     (5, "hinttwo"): [("Isrealites", "Israelites")],
@@ -69,11 +81,18 @@ for n, q in enumerate(root.findall("quiz"), 1):
     if pid in ids:
         pid = pid + "-" + slug(words[0])
     ids.add(pid)
+    if pid in existing_pictures:
+        picture = existing_pictures[pid]
+    elif pid == "paradise":
+        picture = PARADISE_PICTURE
+    else:
+        picture = ""
     puzzles.append({
         "id": pid,
         "category": category,
         "words": words,
         "answer": answer,
+        "picture": picture,
         "accept": [],
         "hints": hints,
     })

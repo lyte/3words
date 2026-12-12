@@ -15,6 +15,8 @@ norm = lambda s: re.sub(r"\s+", " ", s or "").strip()
 for i, (p, x) in enumerate(zip(ps, xs), 1):
     for k in ("id", "category", "words", "answer", "accept", "hints"):
         if k not in p: errs.append(f"#{i} missing {k}")
+    if "picture" in p and not isinstance(p["picture"], str):
+        errs.append(f"#{i} picture must be a string")
     if p["category"] not in ("person", "place", "event", "thing"): errs.append(f"#{i} bad category {p['category']}")
     if len(p["words"]) != 3: errs.append(f"#{i} words {p['words']}")
     # same puzzle as XML (apart from the Pharaoh/affluent spelling fixes)

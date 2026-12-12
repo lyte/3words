@@ -39,6 +39,21 @@ describe("puzzles.json", () => {
     expect(byId.passover.words.join(" ")).not.toContain("Pharoah");
     expect(puzzles.some((puzzle) => puzzle.hints.some((hint) => /^[#.\s]*$/.test(hint)))).toBe(false);
   });
+
+  it("keeps an optional picture line that the game does not require", () => {
+    const line = "A promised, perfect park... Paradise";
+    expect(puzzles.filter((puzzle) => puzzle.picture === "").length).toBe(62);
+    expect(puzzles.find((puzzle) => puzzle.id === "paradise").picture).toBe(line);
+    for (const puzzle of puzzles) {
+      expect(Object.keys(puzzle)).toEqual(["id", "category", "words", "answer", "picture", "accept", "hints"]);
+      expect(typeof puzzle.picture).toBe("string");
+    }
+    const without = { ...puzzles[0] };
+    delete without.picture;
+    expect(validatePuzzles({ puzzles: [without] })).toEqual([]);
+    expect(validatePuzzles({ puzzles: [{ ...puzzles[0], picture: "" }] })).toEqual([]);
+    expect(validatePuzzles({ puzzles: [{ ...puzzles[0], picture: 1 }] }).some((error) => error.includes("picture"))).toBe(true);
+  });
 });
 
 describe("validatePuzzles", () => {
