@@ -50,6 +50,7 @@ Anyone who can open the game can also open `puzzles.json` and see the answers, b
 | `category` | `person`, `place`, `event` or `thing` |
 | `words` | The three clue words |
 | `answer` | The correct answer |
+| `picture` | Optional one-line breakdown for a future word-picture card. Not shown in the game yet. Use `""` until you write one. Paradise is filled in: `A promised, perfect park... Paradise`. An older puzzle file that omits `picture` still loads. |
 | `accept` | Other spellings that also count. Use `[]` if there are none. |
 | `hints` | 0, 1 or 2 hints |
 

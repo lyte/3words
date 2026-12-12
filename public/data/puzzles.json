@@ -10,6 +10,7 @@
         "anointed"
       ],
       "answer": "aaron",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person is male.",
@@ -25,6 +26,7 @@
         "eternity"
       ],
       "answer": "eve",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person is female.",
@@ -40,6 +42,7 @@
         "prisoner"
       ],
       "answer": "paul",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was male.",
@@ -55,6 +58,7 @@
         "deadly"
       ],
       "answer": "dinah",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was female.",
@@ -70,6 +74,7 @@
         "hanged"
       ],
       "answer": "haman",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was male.",
@@ -85,6 +90,7 @@
         "rescue"
       ],
       "answer": "rahab",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was female.",
@@ -100,6 +106,7 @@
         "destroyer"
       ],
       "answer": "delilah",
+      "picture": "",
       "accept": [],
       "hints": [
         "du·plic·i·tous: (adj) deceitful. Female",
@@ -115,6 +122,7 @@
         "spear"
       ],
       "answer": "saul",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was male.",
@@ -130,6 +138,7 @@
         "beautifies"
       ],
       "answer": "bezalel",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was male.",
@@ -145,6 +154,7 @@
         "excitement"
       ],
       "answer": "elizabeth",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was female.",
@@ -160,6 +170,7 @@
         "persecutor"
       ],
       "answer": "peninnah",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was female.",
@@ -175,6 +186,7 @@
         "prosecutor"
       ],
       "answer": "pilate",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was male.",
@@ -190,6 +202,7 @@
         "jackal"
       ],
       "answer": "jezebel",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was female.",
@@ -205,6 +218,7 @@
         "cried"
       ],
       "answer": "cephas",
+      "picture": "",
       "accept": [],
       "hints": [
         "He is named in five different ways in the Scriptures.",
@@ -220,6 +234,7 @@
         "marooned"
       ],
       "answer": "malta",
+      "picture": "",
       "accept": [],
       "hints": [
         "Still exists to this day.",
@@ -235,6 +250,7 @@
         "seduced"
       ],
       "answer": "samson",
+      "picture": "",
       "accept": [],
       "hints": [
         "A Nazirite from birth.",
@@ -250,6 +266,7 @@
         "nakedness"
       ],
       "answer": "naaman",
+      "picture": "",
       "accept": [],
       "hints": [
         "Syrian army chief of the tenth century B.C.E.",
@@ -265,6 +282,7 @@
         "numerator"
       ],
       "answer": "noah",
+      "picture": "",
       "accept": [],
       "hints": [
         "He was counting something...",
@@ -280,6 +298,7 @@
         "adversary"
       ],
       "answer": "absalom",
+      "picture": "",
       "accept": [],
       "hints": [
         "Person was male.",
@@ -295,6 +314,7 @@
         "priest"
       ],
       "answer": "phinehas",
+      "picture": "",
       "accept": [],
       "hints": [
         "Two people shared this same name, one good the other bad.",
@@ -310,6 +330,7 @@
         "priest"
       ],
       "answer": "phinehas",
+      "picture": "",
       "accept": [],
       "hints": [
         "Two people shared this same name, one bad the other good.",
@@ -325,6 +346,7 @@
         "persecutors"
       ],
       "answer": "pharisees",
+      "picture": "",
       "accept": [],
       "hints": [
         "A group of people.",
@@ -340,6 +362,7 @@
         "lukewarmness"
       ],
       "answer": "Laodicea",
+      "picture": "",
       "accept": [],
       "hints": [
         "A city in the western part of Asia Minor.",
@@ -355,6 +378,7 @@
         "warning"
       ],
       "answer": "watchtower",
+      "picture": "",
       "accept": [],
       "hints": []
     },
@@ -367,6 +391,7 @@
         "priesthood"
       ],
       "answer": "pentecost",
+      "picture": "",
       "accept": [],
       "hints": [
         "33",
@@ -382,6 +407,7 @@
         "plague"
       ],
       "answer": "passover",
+      "picture": "",
       "accept": [],
       "hints": [
         "An annual festival observed on the 14th day of Abib.",
@@ -397,6 +423,7 @@
         "park"
       ],
       "answer": "paradise",
+      "picture": "A promised, perfect park... Paradise",
       "accept": [],
       "hints": [
         "Book of Genesis.",
@@ -412,6 +439,7 @@
         "penned"
       ],
       "answer": "patmos",
+      "picture": "",
       "accept": [],
       "hints": [
         "An island.",
@@ -427,6 +455,7 @@
         "passages"
       ],
       "answer": "pentateuch",
+      "picture": "",
       "accept": [],
       "hints": [
         "Written by Moses.",
@@ -442,6 +471,7 @@
         "annihilate"
       ],
       "answer": "armageddon",
+      "picture": "",
       "accept": [],
       "hints": [
         "Meaning “Mountain of Megiddo”",
@@ -457,6 +487,7 @@
         "atonement"
       ],
       "answer": "altar",
+      "picture": "",
       "accept": [],
       "hints": [
         "A raised structure or platform.",
@@ -472,6 +503,7 @@
         "aid"
       ],
       "answer": "apollos",
+      "picture": "",
       "accept": [],
       "hints": [
         "He preached boldly OR plants.",
@@ -487,6 +519,7 @@
         "problem"
       ],
       "answer": "peter",
+      "picture": "",
       "accept": [],
       "hints": [
         "Was a fisherman.",
@@ -502,6 +535,7 @@
         "man"
       ],
       "answer": "moses",
+      "picture": "",
       "accept": [],
       "hints": [
         "Felt he was unable to speak fluently.",
@@ -517,6 +551,7 @@
         "announcer"
       ],
       "answer": "aaron",
+      "picture": "",
       "accept": [],
       "hints": []
     },
@@ -529,6 +564,7 @@
         "ass-herder"
       ],
       "answer": "abdon",
+      "picture": "",
       "accept": [],
       "hints": [
         "A Judge whose rule of 8 years was peaceful.",
@@ -544,6 +580,7 @@
         "wasteland"
       ],
       "answer": "wilderness",
+      "picture": "",
       "accept": [],
       "hints": [
         "A sparsely settled, uncultivated land."
@@ -558,6 +595,7 @@
         "garbage"
       ],
       "answer": "gehenna",
+      "picture": "",
       "accept": [],
       "hints": [
         "Located southwest of ancient Jerusalem.",
@@ -573,6 +611,7 @@
         "home"
       ],
       "answer": "heaven",
+      "picture": "",
       "accept": [],
       "hints": [
         "Look to the stars.",
@@ -588,6 +627,7 @@
         "deposit"
       ],
       "answer": "denarius",
+      "picture": "",
       "accept": [],
       "hints": [
         "Daily wage of a laborer.",
@@ -603,6 +643,7 @@
         "lengthened"
       ],
       "answer": "lazarus",
+      "picture": "",
       "accept": [],
       "hints": [
         "Lived in Bethany.",
@@ -618,6 +659,7 @@
         "puddle-jumper"
       ],
       "answer": "paul",
+      "picture": "",
       "accept": [],
       "hints": [
         "He traveled great distances.",
@@ -633,6 +675,7 @@
         "sovereign"
       ],
       "answer": "solomon",
+      "picture": "",
       "accept": [],
       "hints": [
         "Was counselled by the prophet Nathan.",
@@ -648,6 +691,7 @@
         "mangled"
       ],
       "answer": "mephibosheth",
+      "picture": "",
       "accept": [],
       "hints": [
         "At five years he “had a fall and was lamed” in both feet.",
@@ -663,6 +707,7 @@
         "mother"
       ],
       "answer": "mary",
+      "picture": "",
       "accept": [],
       "hints": [
         "From the tribe of Judah and a descendant of David.",
@@ -678,6 +723,7 @@
         "atop"
       ],
       "answer": "ararat",
+      "picture": "",
       "accept": [],
       "hints": [
         "Mountain peak nearly 16,950 ft high.",
@@ -693,6 +739,7 @@
         "grabber"
       ],
       "answer": "gehazi",
+      "picture": "",
       "accept": [],
       "hints": [
         "Greed for selfish gain proved to be his downfall.",
@@ -708,6 +755,7 @@
         "land"
       ],
       "answer": "lebanon",
+      "picture": "",
       "accept": [],
       "hints": [
         "Extending from NNE to SSW for about 160 km (100 mi) along the Mediterranean Sea.",
@@ -723,6 +771,7 @@
         "posturer"
       ],
       "answer": "pharaoh",
+      "picture": "",
       "accept": [],
       "hints": [
         "Many individuals in the Bible had this title but few are named.",
@@ -738,6 +787,7 @@
         "assault"
       ],
       "answer": "achan",
+      "picture": "",
       "accept": [],
       "hints": [
         "Ai the city.",
@@ -753,6 +803,7 @@
         "wonder"
       ],
       "answer": "wine",
+      "picture": "",
       "accept": [],
       "hints": [
         "Hebrew word yaʹyin.",
@@ -768,6 +819,7 @@
         "speech"
       ],
       "answer": "salt",
+      "picture": "",
       "accept": [],
       "hints": [
         "Often used in the Bible figuratively.",
@@ -783,6 +835,7 @@
         "monaural"
       ],
       "answer": "malchus",
+      "picture": "",
       "accept": [],
       "hints": [
         "monaural (adj): of, relating to, or affecting one ear.",
@@ -798,6 +851,7 @@
         "moons"
       ],
       "answer": "methuselah",
+      "picture": "",
       "accept": [],
       "hints": [
         "Was of the eighth human generation.",
@@ -813,6 +867,7 @@
         "man"
       ],
       "answer": "meshach",
+      "picture": "",
       "accept": [],
       "hints": [
         "Always names 2nd in a group of three Israelites taken captive to Babylon.",
@@ -828,6 +883,7 @@
         "appellation"
       ],
       "answer": "abba",
+      "picture": "",
       "accept": [],
       "hints": [
         "Not necessarily a person but an endearing form of address rather than a title.",
@@ -843,6 +899,7 @@
         "administrator"
       ],
       "answer": "Azariah",
+      "picture": "",
       "accept": [],
       "hints": [
         "His Hebrew name, but he also had a Babylonian one.",
@@ -858,6 +915,7 @@
         "group"
       ],
       "answer": "gog",
+      "picture": "",
       "accept": [],
       "hints": [
         "Not a person but a group gathered to a final event.",
@@ -873,6 +931,7 @@
         "less"
       ],
       "answer": "leah",
+      "picture": "",
       "accept": [],
       "hints": [
         "The older daughter of Laban.",
@@ -888,6 +947,7 @@
         "sins"
       ],
       "answer": "samuel",
+      "picture": "",
       "accept": [],
       "hints": [
         "He led Israel in true worship.",
@@ -903,6 +963,7 @@
         "meal"
       ],
       "answer": "martha",
+      "picture": "",
       "accept": [],
       "hints": [
         "This person is female.",
@@ -918,6 +979,7 @@
         "twin"
       ],
       "answer": "thomas",
+      "picture": "",
       "accept": [],
       "hints": [
         "torpidly: Sluggish, lethargic, or inactive.",
@@ -933,6 +995,7 @@
         "city"
       ],
       "answer": "capernaum",
+      "picture": "",
       "accept": [],
       "hints": [
         "located on the NW shores of the Sea of Galilee.",
