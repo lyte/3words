@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="utf-8"?>
+<collection>
+    <quiz>
+		<category>person</category>
+		<words>apologetic assistant anointed</words>
+		<answer>aaron</answer>
+		<hintone>Person is male.</hintone>
+		<hinttwo>Found in the Hebrew scriptures.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category> 
+		<words>eating ended eternity</words>
+		<answer>eve</answer>
+		<hintone>Person is female.</hintone>
+		<hinttwo>Found in the Hebrew scriptures.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category> 
+		<words>popular preaching prisoner</words>
+		<answer>paul</answer>
+		<hintone>Person was male.</hintone>
+		<hinttwo>He was an apostle.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>defiant daughter deadly</words>
+		<answer>dinah</answer>
+		<hintone>Person was female.</hintone>
+		<hinttwo>She had avenging brothers.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>honored hater hanged</words>
+		<answer>haman</answer>
+		<hintone>Person was male.</hintone>
+		<hinttwo>Opposed the Isrealites.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>red rope rescue</words>
+		<answer>rahab</answer>
+		<hintone>Person was female.</hintone>
+		<hinttwo>City of Jericho.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>duplicitous dread destroyer</words>
+		<answer>delilah</answer>
+		<hintone>du·plic·i·tous: (adj) deceitful. Female</hintone>
+		<hinttwo>Seeking to destroy a powerful man.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>sovereign’s spiteful spear</words>
+		<answer>saul</answer>
+		<hintone>Person was male.</hintone>
+		<hinttwo>Anointed as King by Samuel.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>blessed builder beautifies</words>
+		<answer>bezalel</answer>
+		<hintone>Person was male.</hintone>
+		<hinttwo>He was assisted by Oholiab.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>elderly embryonic excitement</words>
+		<answer>elizabeth</answer>
+		<hintone>Person was female.</hintone>
+		<hinttwo>Was a relative of Mary.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>productive procreating persecutor</words>
+		<answer>peninnah</answer>
+		<hintone>Person was female.</hintone>
+		<hinttwo>Wife of Elkanah.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>prophetic placating prosecutor</words>
+		<answer>pilate</answer>
+		<hintone>Person was male.</hintone>
+		<hinttwo>Roman governor of Judea.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>jettisoned jewelled jackal </words>
+		<answer>jezebel</answer>
+		<hintone>Person was female.</hintone>
+		<hinttwo>She was a Baal worshiper.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>courageous christian cried</words>
+		<answer>cephas</answer>
+		<hintone>He is named in five different ways in the Scriptures.</hintone>
+		<hinttwo>This name is Semitic equivalent to the name he really goes by.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>place</category>
+		<words>mediterranean mariners marooned</words>
+		<answer>malta</answer>
+		<hintone>Still exsists to this day.</hintone>
+		<hinttwo>An island.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>strong slayer seduced</words>
+		<answer>samson</answer>
+		<hintone>A Nazirite from birth.</hintone>
+		<hinttwo>Tore a lion in two with his bare hands.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>necrotic necessary nakedness</words>
+		<answer>naaman</answer>
+		<hintone>Syrian army chief of the tenth century B.C.E.</hintone>
+		<hinttwo>Visited Elisha.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>notoriously noisy numerator</words>
+		<answer>noah</answer>
+		<hintone>He was counting something...</hintone>
+		<hinttwo>"He proved himself faultless among his contemporaries"</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>attractive ambitious adversary</words>
+		<answer>absalom</answer>
+		<hintone>Person was male.</hintone>
+		<hinttwo>"From the sole of his foot to the crown of his head, there was no flaw in him."</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>piercing protective priest</words>
+		<answer>phinehas</answer>
+		<hintone>Two people shared this same name, one good the other bad.</hintone>
+		<hinttwo>Priestly representative in the army that executed Jehovah’s vengeance upon Midian.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>profaning promiscuous priest</words>
+		<answer>phinehas</answer>
+		<hintone>Two people shared this same name, one bad the other good.</hintone>
+		<hinttwo>The younger of the two “good-for-nothing” sons of priest Eli.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>prominent proud persecutors</words>
+		<answer>pharisees</answer>
+		<hintone>A group of people.</hintone>
+		<hinttwo>Prominent religious sect of Judaism in the first century C.E.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>place</category>
+		<words>letter, lackadaisical lukewarmness</words>
+		<answer>Laodicea</answer>
+		<hintone>A city in the western part of Asia Minor.</hintone>
+		<hinttwo>One of the seven congregations.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>thing</category>
+		<words>watchmen walled warning</words>
+		<answer>watchtower</answer>
+		<hintone>A group of people.</hintone>
+		<hinttwo>Prominent religious sect of Judaism in the first century C.E.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>event</category>
+		<words>poured presence, priesthood</words>
+		<answer>pentecost</answer>
+		<hintone>33</hintone>
+		<hinttwo>Name used in the Christian Greek Scriptures for what is called the Festival of Harvest or Festival of Weeks.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>event</category>
+		<words>partakers, Pharoah’s plague</words>
+		<answer>passover</answer>
+		<hintone>An annual festival observed on the 14th day of Abib.</hintone>
+		<hinttwo>The deliverance of the Israelites from Egypt.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>place</category>
+		<words>promised perfect park</words>
+		<answer>paradise</answer>
+		<hintone>Book of Genesis.</hintone>
+		<hinttwo>Existed for a short time but is promised in the future.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>place</category>
+		<words>pinnacle prophecies penned</words>
+		<answer>patmos</answer>
+		<hintone>An island.</hintone>
+		<hinttwo>Apostle John recieved the Revelation.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>thing</category>
+		<words>published patriarchal passages</words>
+		<answer>pentateuch</answer>
+		<hintone>Written by Moses.</hintone>
+		<hinttwo>Greek word (pentateukhos) meaning “Five Rolls” or “Five Volumes”.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>event</category>
+		<words>almighty armies annihilate</words>
+		<answer>armageddon</answer>
+		<hintone>Meaning “Mountain of Megiddo”</hintone>
+		<hinttwo>Revelation 16:16</hinttwo>
+    </quiz>
+	<quiz>
+		<category>thing</category>
+		<words>anointed acacia atonement</words>
+		<answer>altar</answer>
+		<hintone>A raised structure or platform.</hintone>
+		<hinttwo>Made of wood covered with gold.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>ardent aquatic aid</words>
+		<answer>apollos</answer>
+		<hintone>He preached boldy OR plants.</hintone>
+		<hinttwo>Taught by Aquila and Priscilla.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>periodic partiality problem</words>
+		<answer>peter</answer>
+		<hintone>Was a fisherman.</hintone>
+		<hinttwo>Traveled to Caesarea to preach to Cornelius.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>meek mountain man</words>
+		<answer>moses</answer>
+		<hintone>Felt he was unable to speak fluently.</hintone>
+		<hinttwo>wner of the first 'tablet'.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>alternate assigned announcer</words>
+		<answer>aaron</answer>
+		<hintone>##.</hintone>
+		<hinttwo>##.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>afluent adjudicating ass-herder</words>
+		<answer>abdon</answer>
+		<hintone>A Judge who's rule of 8 years was peaceful.</hintone>
+		<hinttwo>40 sons and 30 grandsons all “rode on seventy full-grown asses,” a sign of considerable wealth and rank at that time.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>place</category>
+		<words>wishful whiner's wasteland</words>
+		<answer>wilderness</answer>
+		<hintone>#.</hintone>
+		<hinttwo>A sparsely settled, uncultivated land.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>place</category>
+		<words>ghastly grill garbage</words>
+		<answer>gehenna</answer>
+		<hintone>Located southwest of ancient Jerusalem.</hintone>
+		<hinttwo>Valley of Hinnom.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>place</category>
+		<words>huge holy home</words>
+		<answer>heaven</answer>
+		<hintone>Look to the stars.</hintone>
+		<hinttwo>Is high or lofty.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>thing</category>
+		<words>domestic's daily deposit</words>
+		<answer>denarius</answer>
+		<hintone>Daily wage of a laborer.</hintone>
+		<hinttwo>Coin.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>life lovingly lengthened</words>
+		<answer>lazarus</answer>
+		<hintone>Lived in Bethany.</hintone>
+		<hinttwo>Tears shed.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>prolific proselytizing puddle-jumper</words>
+		<answer>paul</answer>
+		<hintone>He traveled great distances.</hintone>
+		<hinttwo>A part-time as a tentmaker.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>singular songful sovereign</words>
+		<answer>solomon</answer>
+		<hintone>Was counselled by the prophet Nathan.</hintone>
+		<hinttwo>No king in all the earth who possessed such riches.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>medic’s mistake mangled</words>
+		<answer>mephibosheth</answer>
+		<hintone>At five years he “had a fall and was lamed” in both feet.</hintone>
+		<hinttwo>Son of Jonathan; grandson of King Saul.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>modest miraculous mother</words>
+		<answer>mary</answer>
+		<hintone>From the tribe of Judah and a descendant of David.</hintone>
+		<hinttwo>Relative of Elizabeth, mother of John.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>ark arrived atop</words>
+		<answer>ararat</answer>
+		<hintone>Mountain peak nearly 16,950 ft high.</hintone>
+		<hinttwo>Ark came to rest here 5 months after the deluge. Gen. 8:4</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>greedy garment grabber</words>
+		<answer>gehazi</answer>
+		<hintone>Greed for selfish gain proved to be his downfall.</hintone>
+		<hinttwo>An attendant of Elisha the prophet.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>place</category>
+		<words>luxuriant lumberjack land</words>
+		<answer>lebanon</answer>
+		<hintone>Extending from NNE to SSW for about 160 km (100 mi) along the Mediterranean Sea.</hintone>
+		<hinttwo>Known for it's majestic cedars used in construction. (Eze. 27:5)</hinttwo>
+    </quiz>	
+	<quiz>
+		<category>person</category>
+		<words>proud polytheistic posturer</words>
+		<answer>pharaoh</answer>
+		<hintone>Many individuals in the Bible had this title but few are named.</hintone>
+		<hinttwo>A title given to the kings of Egypt.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>affected Ai assault</words>
+		<answer>achan</answer>
+		<hintone>Ai the city.</hintone>
+		<hinttwo>He found costly garment from Shinar, 50-shekel gold bar and 200 silver shekels which he hid.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>thing</category>
+		<words>wedding water wonder</words>
+		<answer>wine</answer>
+		<hintone>Hebrew word yaʹyin.</hintone>
+		<hinttwo>Jesus first miracle.</hinttwo>
+    </quiz>
+	<quiz>
+		<category>thing</category>
+		<words>sound seasoned speech</words>
+		<answer>salt</answer>
+		<hintone>Often used in the Bible figuratively.</hintone>
+		<hinttwo>Col. 4:6</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>minion momentarily monaural</words>
+		<answer>malchus</answer>
+		<hintone>monayral (adj): of, relating to, or affecting one ear.</hintone>
+		<hinttwo>The high priest’s slave who accompanied Judas Iscariot and the crowd to Gethsemane. John 18:10</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>marked many moons</words>
+		<answer>methuselah</answer>
+		<hintone>Was of the eighth human generation.</hintone>
+		<hinttwo>He enjoyed a life span of 969 years. Genesis 5:25,26</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>memorable middle man</words>
+		<answer>meshach</answer>
+		<hintone>Always names 2nd in a group of three Israelites taken captive to Babylon.</hintone>
+		<hinttwo>The Babylonian name given by Nebuchadnezzar’s chief court official. Dan. 1:7</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>aramaic ancestral appellation</words>
+		<answer>abba</answer>
+		<hintone>Not necessarily a person but an endearing form of address rather than a title.</hintone>
+		<hinttwo>Was among the first words a child learned to speak. Mark 14:36</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>abducted alien administrator</words>
+		<answer>Azariah</answer>
+		<hintone>His Hebrew name, but he also had a Babylonian one.</hintone>
+		<hinttwo>He and his companions were found to be “ten times better than all the magic-practicing priests and the conjurers” of Babylon. Dan. 1:6</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>grouchy global group</words>
+		<answer>gog</answer>
+		<hintone>Not a person but a group gathered to a final event. </hintone>
+		<hinttwo>The name Gog is evidently cryptic or symbolic, not being that of any known human king or leader. Eze. 38:18</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>lady loved less</words>
+		<answer>leah</answer>
+		<hintone>The older daughter of Laban.</hintone>
+		<hinttwo>Jacob worked 7 years for a bride only to be tricked by Laban. Gen. 29:16</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>stated Saul’s sins</words>
+		<answer>samuel</answer>
+		<hintone>He lead Israel in true worship.</hintone>
+		<hinttwo>There are Bible books with his name. 1 Sa 13:10-14</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>made massive meal</words>
+		<answer>martha</answer>
+		<hintone>This person is female.</hintone>
+		<hinttwo>The sister of Lazarus. Luke 10:38-42</hinttwo>
+    </quiz>
+	<quiz>
+		<category>person</category>
+		<words>torpidly trusting twin</words>
+		<answer>thomas</answer>
+		<hintone>torpidly: Sluggish, lethargic, or inactive.</hintone>
+		<hinttwo>Showed a doubting attitude in response to Jesus’ comments. John 11:16</hinttwo>
+    </quiz>
+	<quiz>
+		<category>place</category>
+		<words>Christ’s chosen city</words>
+		<answer>capernaum</answer>
+		<hintone>located on the NW shores of the Sea of Galilee.</hintone>
+		<hinttwo>City in which most of his powerful works had been performed. Luke. 10:13-15</hinttwo>
+    </quiz>
+	
+	
+</collection>

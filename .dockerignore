@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+dist
+dev-dist
+tests
+tools
+**/*.md
+Dockerfile
+docker-compose.yml
+.dockerignore
+.gitignore

@@ -1,0 +1,943 @@
+{
+  "title": "3WORDS",
+  "puzzles": [
+    {
+      "id": "aaron",
+      "category": "person",
+      "words": [
+        "apologetic",
+        "assistant",
+        "anointed"
+      ],
+      "answer": "aaron",
+      "accept": [],
+      "hints": [
+        "Person is male.",
+        "Found in the Hebrew scriptures."
+      ]
+    },
+    {
+      "id": "eve",
+      "category": "person",
+      "words": [
+        "eating",
+        "ended",
+        "eternity"
+      ],
+      "answer": "eve",
+      "accept": [],
+      "hints": [
+        "Person is female.",
+        "Found in the Hebrew scriptures."
+      ]
+    },
+    {
+      "id": "paul",
+      "category": "person",
+      "words": [
+        "popular",
+        "preaching",
+        "prisoner"
+      ],
+      "answer": "paul",
+      "accept": [],
+      "hints": [
+        "Person was male.",
+        "He was an apostle."
+      ]
+    },
+    {
+      "id": "dinah",
+      "category": "person",
+      "words": [
+        "defiant",
+        "daughter",
+        "deadly"
+      ],
+      "answer": "dinah",
+      "accept": [],
+      "hints": [
+        "Person was female.",
+        "She had avenging brothers."
+      ]
+    },
+    {
+      "id": "haman",
+      "category": "person",
+      "words": [
+        "honored",
+        "hater",
+        "hanged"
+      ],
+      "answer": "haman",
+      "accept": [],
+      "hints": [
+        "Person was male.",
+        "Opposed the Israelites."
+      ]
+    },
+    {
+      "id": "rahab",
+      "category": "person",
+      "words": [
+        "red",
+        "rope",
+        "rescue"
+      ],
+      "answer": "rahab",
+      "accept": [],
+      "hints": [
+        "Person was female.",
+        "City of Jericho."
+      ]
+    },
+    {
+      "id": "delilah",
+      "category": "person",
+      "words": [
+        "duplicitous",
+        "dread",
+        "destroyer"
+      ],
+      "answer": "delilah",
+      "accept": [],
+      "hints": [
+        "du·plic·i·tous: (adj) deceitful. Female",
+        "Seeking to destroy a powerful man."
+      ]
+    },
+    {
+      "id": "saul",
+      "category": "person",
+      "words": [
+        "sovereign’s",
+        "spiteful",
+        "spear"
+      ],
+      "answer": "saul",
+      "accept": [],
+      "hints": [
+        "Person was male.",
+        "Anointed as King by Samuel."
+      ]
+    },
+    {
+      "id": "bezalel",
+      "category": "person",
+      "words": [
+        "blessed",
+        "builder",
+        "beautifies"
+      ],
+      "answer": "bezalel",
+      "accept": [],
+      "hints": [
+        "Person was male.",
+        "He was assisted by Oholiab."
+      ]
+    },
+    {
+      "id": "elizabeth",
+      "category": "person",
+      "words": [
+        "elderly",
+        "embryonic",
+        "excitement"
+      ],
+      "answer": "elizabeth",
+      "accept": [],
+      "hints": [
+        "Person was female.",
+        "Was a relative of Mary."
+      ]
+    },
+    {
+      "id": "peninnah",
+      "category": "person",
+      "words": [
+        "productive",
+        "procreating",
+        "persecutor"
+      ],
+      "answer": "peninnah",
+      "accept": [],
+      "hints": [
+        "Person was female.",
+        "Wife of Elkanah."
+      ]
+    },
+    {
+      "id": "pilate",
+      "category": "person",
+      "words": [
+        "prophetic",
+        "placating",
+        "prosecutor"
+      ],
+      "answer": "pilate",
+      "accept": [],
+      "hints": [
+        "Person was male.",
+        "Roman governor of Judea."
+      ]
+    },
+    {
+      "id": "jezebel",
+      "category": "person",
+      "words": [
+        "jettisoned",
+        "jewelled",
+        "jackal"
+      ],
+      "answer": "jezebel",
+      "accept": [],
+      "hints": [
+        "Person was female.",
+        "She was a Baal worshiper."
+      ]
+    },
+    {
+      "id": "cephas",
+      "category": "person",
+      "words": [
+        "courageous",
+        "christian",
+        "cried"
+      ],
+      "answer": "cephas",
+      "accept": [],
+      "hints": [
+        "He is named in five different ways in the Scriptures.",
+        "This name is Semitic equivalent to the name he really goes by."
+      ]
+    },
+    {
+      "id": "malta",
+      "category": "place",
+      "words": [
+        "mediterranean",
+        "mariners",
+        "marooned"
+      ],
+      "answer": "malta",
+      "accept": [],
+      "hints": [
+        "Still exists to this day.",
+        "An island."
+      ]
+    },
+    {
+      "id": "samson",
+      "category": "person",
+      "words": [
+        "strong",
+        "slayer",
+        "seduced"
+      ],
+      "answer": "samson",
+      "accept": [],
+      "hints": [
+        "A Nazirite from birth.",
+        "Tore a lion in two with his bare hands."
+      ]
+    },
+    {
+      "id": "naaman",
+      "category": "person",
+      "words": [
+        "necrotic",
+        "necessary",
+        "nakedness"
+      ],
+      "answer": "naaman",
+      "accept": [],
+      "hints": [
+        "Syrian army chief of the tenth century B.C.E.",
+        "Visited Elisha."
+      ]
+    },
+    {
+      "id": "noah",
+      "category": "person",
+      "words": [
+        "notoriously",
+        "noisy",
+        "numerator"
+      ],
+      "answer": "noah",
+      "accept": [],
+      "hints": [
+        "He was counting something...",
+        "\"He proved himself faultless among his contemporaries\""
+      ]
+    },
+    {
+      "id": "absalom",
+      "category": "person",
+      "words": [
+        "attractive",
+        "ambitious",
+        "adversary"
+      ],
+      "answer": "absalom",
+      "accept": [],
+      "hints": [
+        "Person was male.",
+        "\"From the sole of his foot to the crown of his head, there was no flaw in him.\""
+      ]
+    },
+    {
+      "id": "phinehas",
+      "category": "person",
+      "words": [
+        "piercing",
+        "protective",
+        "priest"
+      ],
+      "answer": "phinehas",
+      "accept": [],
+      "hints": [
+        "Two people shared this same name, one good the other bad.",
+        "Priestly representative in the army that executed Jehovah’s vengeance upon Midian."
+      ]
+    },
+    {
+      "id": "phinehas-profaning",
+      "category": "person",
+      "words": [
+        "profaning",
+        "promiscuous",
+        "priest"
+      ],
+      "answer": "phinehas",
+      "accept": [],
+      "hints": [
+        "Two people shared this same name, one bad the other good.",
+        "The younger of the two “good-for-nothing” sons of priest Eli."
+      ]
+    },
+    {
+      "id": "pharisees",
+      "category": "person",
+      "words": [
+        "prominent",
+        "proud",
+        "persecutors"
+      ],
+      "answer": "pharisees",
+      "accept": [],
+      "hints": [
+        "A group of people.",
+        "Prominent religious sect of Judaism in the first century C.E."
+      ]
+    },
+    {
+      "id": "laodicea",
+      "category": "place",
+      "words": [
+        "letter,",
+        "lackadaisical",
+        "lukewarmness"
+      ],
+      "answer": "Laodicea",
+      "accept": [],
+      "hints": [
+        "A city in the western part of Asia Minor.",
+        "One of the seven congregations."
+      ]
+    },
+    {
+      "id": "watchtower",
+      "category": "thing",
+      "words": [
+        "watchmen",
+        "walled",
+        "warning"
+      ],
+      "answer": "watchtower",
+      "accept": [],
+      "hints": []
+    },
+    {
+      "id": "pentecost",
+      "category": "event",
+      "words": [
+        "poured",
+        "presence,",
+        "priesthood"
+      ],
+      "answer": "pentecost",
+      "accept": [],
+      "hints": [
+        "33",
+        "Name used in the Christian Greek Scriptures for what is called the Festival of Harvest or Festival of Weeks."
+      ]
+    },
+    {
+      "id": "passover",
+      "category": "event",
+      "words": [
+        "partakers,",
+        "Pharaoh’s",
+        "plague"
+      ],
+      "answer": "passover",
+      "accept": [],
+      "hints": [
+        "An annual festival observed on the 14th day of Abib.",
+        "The deliverance of the Israelites from Egypt."
+      ]
+    },
+    {
+      "id": "paradise",
+      "category": "place",
+      "words": [
+        "promised",
+        "perfect",
+        "park"
+      ],
+      "answer": "paradise",
+      "accept": [],
+      "hints": [
+        "Book of Genesis.",
+        "Existed for a short time but is promised in the future."
+      ]
+    },
+    {
+      "id": "patmos",
+      "category": "place",
+      "words": [
+        "pinnacle",
+        "prophecies",
+        "penned"
+      ],
+      "answer": "patmos",
+      "accept": [],
+      "hints": [
+        "An island.",
+        "Apostle John received the Revelation."
+      ]
+    },
+    {
+      "id": "pentateuch",
+      "category": "thing",
+      "words": [
+        "published",
+        "patriarchal",
+        "passages"
+      ],
+      "answer": "pentateuch",
+      "accept": [],
+      "hints": [
+        "Written by Moses.",
+        "Greek word (pentateukhos) meaning “Five Rolls” or “Five Volumes”."
+      ]
+    },
+    {
+      "id": "armageddon",
+      "category": "event",
+      "words": [
+        "almighty",
+        "armies",
+        "annihilate"
+      ],
+      "answer": "armageddon",
+      "accept": [],
+      "hints": [
+        "Meaning “Mountain of Megiddo”",
+        "Revelation 16:16"
+      ]
+    },
+    {
+      "id": "altar",
+      "category": "thing",
+      "words": [
+        "anointed",
+        "acacia",
+        "atonement"
+      ],
+      "answer": "altar",
+      "accept": [],
+      "hints": [
+        "A raised structure or platform.",
+        "Made of wood covered with gold."
+      ]
+    },
+    {
+      "id": "apollos",
+      "category": "person",
+      "words": [
+        "ardent",
+        "aquatic",
+        "aid"
+      ],
+      "answer": "apollos",
+      "accept": [],
+      "hints": [
+        "He preached boldly OR plants.",
+        "Taught by Aquila and Priscilla."
+      ]
+    },
+    {
+      "id": "peter",
+      "category": "person",
+      "words": [
+        "periodic",
+        "partiality",
+        "problem"
+      ],
+      "answer": "peter",
+      "accept": [],
+      "hints": [
+        "Was a fisherman.",
+        "Traveled to Caesarea to preach to Cornelius."
+      ]
+    },
+    {
+      "id": "moses",
+      "category": "person",
+      "words": [
+        "meek",
+        "mountain",
+        "man"
+      ],
+      "answer": "moses",
+      "accept": [],
+      "hints": [
+        "Felt he was unable to speak fluently.",
+        "Owner of the first 'tablet'."
+      ]
+    },
+    {
+      "id": "aaron-alternate",
+      "category": "person",
+      "words": [
+        "alternate",
+        "assigned",
+        "announcer"
+      ],
+      "answer": "aaron",
+      "accept": [],
+      "hints": []
+    },
+    {
+      "id": "abdon",
+      "category": "person",
+      "words": [
+        "affluent",
+        "adjudicating",
+        "ass-herder"
+      ],
+      "answer": "abdon",
+      "accept": [],
+      "hints": [
+        "A Judge whose rule of 8 years was peaceful.",
+        "40 sons and 30 grandsons all “rode on seventy full-grown asses,” a sign of considerable wealth and rank at that time."
+      ]
+    },
+    {
+      "id": "wilderness",
+      "category": "place",
+      "words": [
+        "wishful",
+        "whiner's",
+        "wasteland"
+      ],
+      "answer": "wilderness",
+      "accept": [],
+      "hints": [
+        "A sparsely settled, uncultivated land."
+      ]
+    },
+    {
+      "id": "gehenna",
+      "category": "place",
+      "words": [
+        "ghastly",
+        "grill",
+        "garbage"
+      ],
+      "answer": "gehenna",
+      "accept": [],
+      "hints": [
+        "Located southwest of ancient Jerusalem.",
+        "Valley of Hinnom."
+      ]
+    },
+    {
+      "id": "heaven",
+      "category": "place",
+      "words": [
+        "huge",
+        "holy",
+        "home"
+      ],
+      "answer": "heaven",
+      "accept": [],
+      "hints": [
+        "Look to the stars.",
+        "Is high or lofty."
+      ]
+    },
+    {
+      "id": "denarius",
+      "category": "thing",
+      "words": [
+        "domestic's",
+        "daily",
+        "deposit"
+      ],
+      "answer": "denarius",
+      "accept": [],
+      "hints": [
+        "Daily wage of a laborer.",
+        "Coin."
+      ]
+    },
+    {
+      "id": "lazarus",
+      "category": "person",
+      "words": [
+        "life",
+        "lovingly",
+        "lengthened"
+      ],
+      "answer": "lazarus",
+      "accept": [],
+      "hints": [
+        "Lived in Bethany.",
+        "Tears shed."
+      ]
+    },
+    {
+      "id": "paul-prolific",
+      "category": "person",
+      "words": [
+        "prolific",
+        "proselytizing",
+        "puddle-jumper"
+      ],
+      "answer": "paul",
+      "accept": [],
+      "hints": [
+        "He traveled great distances.",
+        "Part-time as a tentmaker."
+      ]
+    },
+    {
+      "id": "solomon",
+      "category": "person",
+      "words": [
+        "singular",
+        "songful",
+        "sovereign"
+      ],
+      "answer": "solomon",
+      "accept": [],
+      "hints": [
+        "Was counselled by the prophet Nathan.",
+        "No king in all the earth who possessed such riches."
+      ]
+    },
+    {
+      "id": "mephibosheth",
+      "category": "person",
+      "words": [
+        "medic’s",
+        "mistake",
+        "mangled"
+      ],
+      "answer": "mephibosheth",
+      "accept": [],
+      "hints": [
+        "At five years he “had a fall and was lamed” in both feet.",
+        "Son of Jonathan; grandson of King Saul."
+      ]
+    },
+    {
+      "id": "mary",
+      "category": "person",
+      "words": [
+        "modest",
+        "miraculous",
+        "mother"
+      ],
+      "answer": "mary",
+      "accept": [],
+      "hints": [
+        "From the tribe of Judah and a descendant of David.",
+        "Relative of Elizabeth, mother of John."
+      ]
+    },
+    {
+      "id": "ararat",
+      "category": "place",
+      "words": [
+        "ark",
+        "arrived",
+        "atop"
+      ],
+      "answer": "ararat",
+      "accept": [],
+      "hints": [
+        "Mountain peak nearly 16,950 ft high.",
+        "Ark came to rest here 5 months after the deluge. Gen. 8:4"
+      ]
+    },
+    {
+      "id": "gehazi",
+      "category": "person",
+      "words": [
+        "greedy",
+        "garment",
+        "grabber"
+      ],
+      "answer": "gehazi",
+      "accept": [],
+      "hints": [
+        "Greed for selfish gain proved to be his downfall.",
+        "An attendant of Elisha the prophet."
+      ]
+    },
+    {
+      "id": "lebanon",
+      "category": "place",
+      "words": [
+        "luxuriant",
+        "lumberjack",
+        "land"
+      ],
+      "answer": "lebanon",
+      "accept": [],
+      "hints": [
+        "Extending from NNE to SSW for about 160 km (100 mi) along the Mediterranean Sea.",
+        "Known for its majestic cedars used in construction. (Eze. 27:5)"
+      ]
+    },
+    {
+      "id": "pharaoh",
+      "category": "person",
+      "words": [
+        "proud",
+        "polytheistic",
+        "posturer"
+      ],
+      "answer": "pharaoh",
+      "accept": [],
+      "hints": [
+        "Many individuals in the Bible had this title but few are named.",
+        "A title given to the kings of Egypt."
+      ]
+    },
+    {
+      "id": "achan",
+      "category": "person",
+      "words": [
+        "affected",
+        "Ai",
+        "assault"
+      ],
+      "answer": "achan",
+      "accept": [],
+      "hints": [
+        "Ai the city.",
+        "He found a costly garment from Shinar, 50-shekel gold bar and 200 silver shekels which he hid."
+      ]
+    },
+    {
+      "id": "wine",
+      "category": "thing",
+      "words": [
+        "wedding",
+        "water",
+        "wonder"
+      ],
+      "answer": "wine",
+      "accept": [],
+      "hints": [
+        "Hebrew word yaʹyin.",
+        "Jesus' first miracle."
+      ]
+    },
+    {
+      "id": "salt",
+      "category": "thing",
+      "words": [
+        "sound",
+        "seasoned",
+        "speech"
+      ],
+      "answer": "salt",
+      "accept": [],
+      "hints": [
+        "Often used in the Bible figuratively.",
+        "Col. 4:6"
+      ]
+    },
+    {
+      "id": "malchus",
+      "category": "person",
+      "words": [
+        "minion",
+        "momentarily",
+        "monaural"
+      ],
+      "answer": "malchus",
+      "accept": [],
+      "hints": [
+        "monaural (adj): of, relating to, or affecting one ear.",
+        "The high priest’s slave who accompanied Judas Iscariot and the crowd to Gethsemane. John 18:10"
+      ]
+    },
+    {
+      "id": "methuselah",
+      "category": "person",
+      "words": [
+        "marked",
+        "many",
+        "moons"
+      ],
+      "answer": "methuselah",
+      "accept": [],
+      "hints": [
+        "Was of the eighth human generation.",
+        "He enjoyed a life span of 969 years. Genesis 5:25,26"
+      ]
+    },
+    {
+      "id": "meshach",
+      "category": "person",
+      "words": [
+        "memorable",
+        "middle",
+        "man"
+      ],
+      "answer": "meshach",
+      "accept": [],
+      "hints": [
+        "Always names 2nd in a group of three Israelites taken captive to Babylon.",
+        "The Babylonian name given by Nebuchadnezzar’s chief court official. Dan. 1:7"
+      ]
+    },
+    {
+      "id": "abba",
+      "category": "person",
+      "words": [
+        "aramaic",
+        "ancestral",
+        "appellation"
+      ],
+      "answer": "abba",
+      "accept": [],
+      "hints": [
+        "Not necessarily a person but an endearing form of address rather than a title.",
+        "Was among the first words a child learned to speak. Mark 14:36"
+      ]
+    },
+    {
+      "id": "azariah",
+      "category": "person",
+      "words": [
+        "abducted",
+        "alien",
+        "administrator"
+      ],
+      "answer": "Azariah",
+      "accept": [],
+      "hints": [
+        "His Hebrew name, but he also had a Babylonian one.",
+        "He and his companions were found to be “ten times better than all the magic-practicing priests and the conjurers” of Babylon. Dan. 1:6"
+      ]
+    },
+    {
+      "id": "gog",
+      "category": "person",
+      "words": [
+        "grouchy",
+        "global",
+        "group"
+      ],
+      "answer": "gog",
+      "accept": [],
+      "hints": [
+        "Not a person but a group gathered to a final event.",
+        "The name Gog is evidently cryptic or symbolic, not being that of any known human king or leader. Eze. 38:18"
+      ]
+    },
+    {
+      "id": "leah",
+      "category": "person",
+      "words": [
+        "lady",
+        "loved",
+        "less"
+      ],
+      "answer": "leah",
+      "accept": [],
+      "hints": [
+        "The older daughter of Laban.",
+        "Jacob worked 7 years for a bride only to be tricked by Laban. Gen. 29:16"
+      ]
+    },
+    {
+      "id": "samuel",
+      "category": "person",
+      "words": [
+        "stated",
+        "Saul’s",
+        "sins"
+      ],
+      "answer": "samuel",
+      "accept": [],
+      "hints": [
+        "He led Israel in true worship.",
+        "There are Bible books with his name. 1 Sa 13:10-14"
+      ]
+    },
+    {
+      "id": "martha",
+      "category": "person",
+      "words": [
+        "made",
+        "massive",
+        "meal"
+      ],
+      "answer": "martha",
+      "accept": [],
+      "hints": [
+        "This person is female.",
+        "The sister of Lazarus. Luke 10:38-42"
+      ]
+    },
+    {
+      "id": "thomas",
+      "category": "person",
+      "words": [
+        "torpidly",
+        "trusting",
+        "twin"
+      ],
+      "answer": "thomas",
+      "accept": [],
+      "hints": [
+        "torpidly: Sluggish, lethargic, or inactive.",
+        "Showed a doubting attitude in response to Jesus’ comments. John 11:16"
+      ]
+    },
+    {
+      "id": "capernaum",
+      "category": "place",
+      "words": [
+        "Christ’s",
+        "chosen",
+        "city"
+      ],
+      "answer": "capernaum",
+      "accept": [],
+      "hints": [
+        "located on the NW shores of the Sea of Galilee.",
+        "City in which most of his powerful works had been performed. Luke 10:13-15"
+      ]
+    }
+  ]
+}
