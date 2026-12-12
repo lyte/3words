@@ -5,13 +5,14 @@ services:
     container_name: 3words
     restart: unless-stopped
     ports:
-      - "8088:80"
+      - "7767:7777"
     volumes:
       - /DATA/AppData/3words/data:/usr/share/nginx/html/data
     x-casaos:
       envs: []
       ports:
-        - container: "80"
+        - container: "7777"
+          host: "7767"
           description:
             en_us: Web port for the game
 x-casaos:
@@ -23,4 +24,4 @@ x-casaos:
     en_us: 3WORDS
   tagline:
     en_us: Guess the Bible character, place, event or thing from three words
-  port_map: "8088"
+  port_map: "7767"

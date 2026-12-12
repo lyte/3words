@@ -18,4 +18,4 @@ RUN chmod +x /docker-entrypoint.d/40-seed-puzzles.sh
 COPY --from=build /app/dist /usr/share/nginx/html
 RUN mkdir -p /seed && cp /usr/share/nginx/html/data/puzzles.json /seed/puzzles.json
 
-EXPOSE 80
+EXPOSE 7777

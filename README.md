@@ -15,7 +15,7 @@ You need CasaOS open in a browser on your home server.
 3. Choose **Install a customized app**.
 4. At the top right, click **Import**, then **Docker Compose**.
 5. Paste the compose file below (it is also saved as `docker-compose.yml` in this project).
-6. Check the port. The game uses **8088**, so it does not take port 3000 or 7757. If 8088 is already in use on your server, change only the number on the left in `"8088:80"`.
+6. Check the port. The game is published on host port **7767**, and the container listens on **7777** (`7767:7777`). That stays clear of Phil-ament (7720 and 7730) and SmugglerWars (7747 and 7757). If 7767 is already in use on your server, change only the number on the left in `"7767:7777"`.
 7. Click **Submit**, then **Install**.
 8. When it finishes, click the **3WORDS** tile.
 
@@ -40,13 +40,14 @@ services:
     container_name: 3words
     restart: unless-stopped
     ports:
-      - "8088:80"
+      - "7767:7777"
     volumes:
       - /DATA/AppData/3words/data:/usr/share/nginx/html/data
     x-casaos:
       envs: []
       ports:
-        - container: "80"
+        - container: "7777"
+          host: "7767"
           description:
             en_us: Web port for the game
 x-casaos:
@@ -58,7 +59,7 @@ x-casaos:
     en_us: 3WORDS
   tagline:
     en_us: Guess the Bible character, place, event or thing from three words
-  port_map: "8088"
+  port_map: "7767"
 ```
 
 ## Play
@@ -94,7 +95,7 @@ Anyone who can open the game can also open `puzzles.json` and see the answers, b
 docker compose up -d
 ```
 
-Then open `http://localhost:8088`.
+Then open `http://localhost:7767`.
 
 To keep your own puzzle file in a folder next to the compose file, change the volume line to:
 
