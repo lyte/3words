@@ -193,7 +193,7 @@ function renderInstructions() {
   const total = state.puzzles.length;
   const icons = CATEGORIES.map((category) => `<li class="active">${categoryIcon(category, true)}<span>${CATEGORY_NAME[category]}</span></li>`).join("");
   return `<h1>Instructions:</h1>
-    <p>Guess the bible character, place, event or thing described by three words. <strong>The first letter of your answer begins with the same first letters as your clues</strong>. The order of the words is often important. Try to use the hints only when you are stuck. Press SKIP at any time to try another one. This is best played with a group of friends. Scroll down for more game play details.</p>
+    <p>Guess the Bible character, place, event or thing described by three words. <strong>The first letter of your answer begins with the same first letters as your clues</strong>. The order of the words is often important. Try to use the hints only when you are stuck. Press SKIP at any time to try another one. This is best played with a group of friends. Scroll down for more game play details.</p>
     <p class="footnote">${total} questions</p>
     <div class="start-row"><a class="btn btn-purple" href="#/play">START THE GAME</a></div>
     <details class="rules" open>
@@ -204,12 +204,12 @@ function renderInstructions() {
         <p>Sample question:</p>
         <h2 class="guess-heading">Guess Where:</h2>
         <p class="sample-clue">promised perfect park</p>
-        <p>Break it down and give each word some thought: This place is a '<strong>p</strong>romise' likely by God because it is '<strong>p</strong>erfect'. To complete the word picture it's a <strong>p</strong>ark which we are all familair with. So this place is... <strong>P</strong>aradise.</p>
+        <p>Break it down and give each word some thought: This place is a '<strong>p</strong>romise' likely by God because it is '<strong>p</strong>erfect'. To complete the word picture it's a <strong>p</strong>ark which we are all familiar with. So this place is... <strong>P</strong>aradise.</p>
         <h2>Hints:</h2>
-        <p>The first hint is always the most basic but can sometimes give it away. Use the hints only when you're stumped and don't have any ideas. Hint #2 can will help narrow your focus to specific place or time or even area of your Bible.</p>
+        <p>The first hint is always the most basic but can sometimes give it away. Use the hints only when you're stumped and don't have any ideas. Hint #2 will help narrow your focus to a specific place or time, or even an area of your Bible.</p>
         <h2>Answer:</h2>
-        <p>Type in your answer and hit CHECK YOUR ANSWER, this is where accurate spelling comes in handy. Use your Bible or ask a friend(s). If you can't get it right check the Bible verse(s) given in the 2nd hint to track down the answer, if it's available.</p>
-        <p>There are no points given just the joy of learning a new means to remember your favourite, and some not so easy to recall, examples from the Bible. Take the time to come up with your own with friends/family!</p>
+        <p>Type in your answer and hit CHECK YOUR ANSWER. This is where accurate spelling comes in handy. Use your Bible or ask a friend or friends. If you can't get it right, check the Bible verse or verses given in the 2nd hint to track down the answer, if it's available.</p>
+        <p>There are no points given, just the joy of learning a new means to remember your favourite, and some not so easy to recall, examples from the Bible. Take the time to come up with your own with friends/family!</p>
         <p>Simple enough? Go ahead and test your knowledge and above all have FUN!</p>
         <div class="start-row"><a class="btn btn-purple" href="#/play">START THE GAME</a></div>
       </div>
