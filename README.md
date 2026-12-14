@@ -4,6 +4,8 @@ Guess the Bible character, place, event or thing described by three words. **The
 
 This is a small website in one container. There is no account, no database and no leaderboard. Each player's correct answers, skips, revealed answers and hint use stay in that player's browser until they press **Reset progress**.
 
+Link previews use `public/share-image.jpg`. The page tags point at https://raw.githubusercontent.com/lyte/3words/main/public/share-image.jpg.
+
 ## Game play details
 
 The subject is shown at the top of the screen with the following icons: Person, Place, Event and Thing. The current one is purple and the rest are grey.
