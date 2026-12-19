@@ -34,7 +34,7 @@ Simple enough? Go ahead and test your knowledge and above all have FUN!
 
 - Try to use the hints only when you are stuck. Press **SKIP** at any time to try another one. A skip counts as skipped. It replaces the old Previous and Next arrows.
 - **REVEAL ANSWER** is the faded button. It asks "Are you sure you want to see the answer?" Closing the answer window moves on. A revealed puzzle is not correct and not skipped.
-- **Check Your Answer** ignores capitals, spaces and small misspellings. Very short answers have to be exact. A near miss still counts, and the game shows the usual spelling.
+- **Check Your Answer** ignores capitals, spaces and small misspellings. Very short answers have to be exact. A near miss still counts, and the game shows the usual spelling. A correct answer opens the word picture: the three clue words stacked, each first letter in purple, then the answer and its one-line breakdown. **NEXT** moves on.
 - The icons at the top are a reminder of the category. They are not filters. Next to them you see the position, then Correct and Skipped.
 - Hint use is remembered quietly and shown on the All done screen and in Settings.
 - **Play again** walks through the puzzles once more. The counts stay until you reset them.
@@ -52,7 +52,7 @@ Anyone who can open the game can also open `puzzles.json` and see the answers, b
 | `category` | `person`, `place`, `event` or `thing` |
 | `words` | The three clue words |
 | `answer` | The correct answer |
-| `picture` | Optional one-line breakdown for a future word-picture card. Not shown in the game yet. Use `""` until you write one. Paradise is filled in: `A promised, perfect park... Paradise`. An older puzzle file that omits `picture` still loads. |
+| `picture` | One-line breakdown shown under the answer on the word-picture card. Use `""` to leave that line off. Paradise is `A promised, perfect park... Paradise`. An older puzzle file that omits `picture` still loads. |
 | `accept` | Other spellings that also count. Use `[]` if there are none. |
 | `hints` | 0, 1 or 2 hints |
 
