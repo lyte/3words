@@ -509,6 +509,64 @@ dialog h2 {
   margin: 0.2rem 0 0.2rem;
 }
 
+.word-picture {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  padding: 1.15rem 1.15rem 1.05rem;
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.18);
+  margin: 0.15rem 0 1.5rem;
+  max-width: 28rem;
+  scroll-margin-top: 0.75rem;
+}
+
+.word-picture-correct {
+  margin: 0 0 0.85rem;
+  color: var(--ok);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.word-picture-stack {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.word-picture-stack li {
+  font-size: 1.55rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.picture-letter {
+  color: #965ba5;
+  font-weight: 700;
+}
+
+.word-picture-answer {
+  margin: 0.85rem 0 0.7rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  font-size: 2rem;
+  font-weight: 200;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.word-picture-line {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.word-picture-next {
+  margin-top: 1rem;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -552,6 +610,32 @@ body.group-mode .revealed-answer {
   font-size: clamp(2.6rem, 6vw, 4rem);
 }
 
+body.group-mode .word-picture {
+  max-width: none;
+  text-align: center;
+  padding: 1.5rem 1.4rem 1.25rem;
+}
+
+body.group-mode .word-picture-stack li {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  line-height: 1.12;
+}
+
+body.group-mode .word-picture-answer {
+  font-size: clamp(2.6rem, 6.5vw, 4.4rem);
+}
+
+body.group-mode .word-picture-line {
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+body.group-mode .word-picture-next {
+  min-width: 8rem;
+}
+
 @media (max-width: 420px) {
   h1,
   .answer-label {
@@ -560,6 +644,14 @@ body.group-mode .revealed-answer {
 
   .clue {
     font-size: 1.4rem;
+  }
+
+  .word-picture-stack li {
+    font-size: 1.45rem;
+  }
+
+  .word-picture-answer {
+    font-size: 1.85rem;
   }
 
   .stat-group {

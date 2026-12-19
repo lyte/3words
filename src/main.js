@@ -21,6 +21,7 @@ import { shouldStartInGroupMode } from "./group.js";
 import { resolveTheme } from "./theme.js";
 import { shuffle } from "./shuffle.js";
 import { CATEGORIES, CATEGORY_NAME, GUESS, categoryIcon } from "./icons.js";
+import { renderWordPicture } from "./picture.js";
 
 const main = document.querySelector("#main");
 const live = document.querySelector("#live");
@@ -154,10 +155,13 @@ function render(options = {}) {
     window.scrollTo(0, 0);
   }
   state.renderedKey = key;
+  if (options.scrollTo) {
+    document.querySelector(options.scrollTo)?.scrollIntoView({ block: "start" });
+  }
   if (options.focus) {
     const el = document.querySelector(options.focus);
     if (el) {
-      el.focus();
+      el.focus({ preventScroll: Boolean(options.scrollTo) });
       if (options.select && el.select) el.select();
     }
   }
@@ -220,6 +224,10 @@ function renderInstructions() {
 function renderPlay() {
   const puzzle = currentPuzzle();
   if (!puzzle) return renderDone();
+  if (state.feedback?.ok) {
+    return `${categoryBar(puzzle.category)}
+      ${renderWordPicture(puzzle)}`;
+  }
   const hints = (puzzle.hints || []).map((hint, index) => {
     const open = state.openHints.has(`${puzzle.id}:${index}`);
     return `<div class="hint-card">
@@ -335,7 +343,7 @@ function onCheck(value) {
     state.feedback = result;
     const spoken = result.exact ? "Correct!" : `Correct! The answer is ${displayAnswer(result.answer)}.`;
     say(spoken);
-    render({ keepScroll: true, focus: "#next-btn" });
+    render({ focus: "#next-btn", scrollTo: ".type-list" });
     return;
   }
   state.feedback = result;
